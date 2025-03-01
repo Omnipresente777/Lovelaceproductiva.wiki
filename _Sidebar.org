@@ -1,0 +1,14 @@
+
+1. **Logo y título**: Logo de **Lovelace Productiva** y título de la aplicación.
+2. **Secciones principales**:
+ * **Inicio**: Resumen de tareas y eventos del día.
+ * **Tareas**: Lista de tareas pendientes y completadas.
+ * **Calendario**: Visión general del calendario con eventos y citas.
+ * **Notas**: Área para tomar notas y recordatorios.
+3. **Secciones secundarias**:
+ * **Configuración**: Ajustes de la aplicación y preferencias del usuario.
+ * **Ayuda**: Documentación y soporte técnico.
+ * **Acerca de**: Información sobre la aplicación y su equipo de desarrollo.
+**Diseño del sidebar:**
+
+¿
